@@ -1,5 +1,5 @@
 # HotkeyListener.ps1 - global hotkeys for MSI User Scenario switching.
-# Ctrl+Alt+1 = Extreme Performance   Ctrl+Alt+2 = Balanced
+# Ctrl+Alt+1 = Extreme               Ctrl+Alt+2 = Balanced
 # Ctrl+Alt+3 = Silent                Ctrl+Alt+4 = Super ECO
 # Shows a translucent black pill OSD; the mode text pops in one letter at a
 # time (staggered scale-bounce), holds, then shrinks and fades out.
@@ -317,7 +317,7 @@ public class MsiHotkeyForm : Form
     const uint MOD_ALT = 0x1, MOD_CONTROL = 0x2, MOD_NOREPEAT = 0x4000;
     const int WM_HOTKEY = 0x0312;
 
-    static readonly string[] Names = { "Extreme Performance", "Balanced", "Silent", "Super ECO" };
+    static readonly string[] Names = { "Extreme", "Balanced", "Silent", "Super ECO" };
     static readonly string[] Tasks = { "extreme", "balanced", "silent", "eco" };
     static readonly Color[] Accents = {
         Color.FromArgb(255, 45, 45),    // extreme  - bright red
